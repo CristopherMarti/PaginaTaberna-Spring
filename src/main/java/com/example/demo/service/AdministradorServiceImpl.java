@@ -50,7 +50,7 @@ public class AdministradorServiceImpl implements AdministradorService {
     }
 
     @Override
-    public Administrador saveAdministrador(Administrador admin) { // MÉTODO REQUERIDO
+    public Administrador saveAdministrador(Administrador admin) {
         administradorDAO.guardar(admin); // Llama al DAO para persistir
         return admin;
     }
